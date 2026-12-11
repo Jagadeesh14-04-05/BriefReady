@@ -44,6 +44,8 @@ const deliverables = [
 ]
 
 const features = [
+  'view products',
+'order online',
   'product listings',
   'product pages',
   'online payment',
